@@ -1,6 +1,6 @@
 # Los Angeles Law Jobs
 
-**121 open roles at 42 employers** · updated December 23, 2026
+**121 open roles at 42 employers** · updated December 24, 2026
 
 Every open legal role in Los Angeles: law firm associates, paralegals, legal assistants and in-house counsel.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Boutique Recruiting (via Boutique Recruiting) (15), Lewis Brisbois (13), Morgan and Morgan (12), Jacoby and Meyers (11), Munger Tolles and Olson (7), Sheppard Mullin (5), Quintairos Prieto (4), Alston and Bird (4)
 
-**28 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs).
+**26 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs).
 
 **Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
@@ -44,8 +44,8 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | *Members only* | LA - Senior Employment Litigation Associate / Of Counsel - Multinational Mass Media | Los Angeles | 7+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=commercial-litigation&utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs) |
 | *Members only* | Pre-Litigation Personal Injury Attorney | Los Angeles | 5+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=plaintiff-side-contingency&utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs) |
 | *Members only* | Midlevel to Senior Trade Secrets & Non-Compete Litigator | Los Angeles | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=commercial-litigation&utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs) |
-| *Members only* | Sr Paralegal - Commercial Real Estate | Los Angeles | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs) |
-| *Members only* | Director, Estate Planning | Los Angeles | 8+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=family-estate-law&utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs) |
+| [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs) | Sr Paralegal - Commercial Real Estate | Los Angeles | 3+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/dla-piper-sr-paralegal-commercial-real-estate-39b3a9d?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs) |
+| Mariner Wealth Advisors | Director, Estate Planning | Los Angeles | 8+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/mariner-wealth-advisors-director-estate-planning-239c51e?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs) |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs) | General Liability Pre Suit Attorney | Los Angeles | 1+ yr | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/morgan-and-morgan-general-liability-pre-suit-attorney-3ec3a86?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs) |
 | [Boutique Recruiting (via Boutique Recruiting)](https://www.bellavego.com/firms/boutique-recruiting-via-boutique-recruiting?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs) | Employment Defense Attorney | Los Angeles | 3+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/boutique-recruiting-via-boutique-recruit-employment-defense-attorney-1398f17?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs) |
 | [Boutique Recruiting (via Boutique Recruiting)](https://www.bellavego.com/firms/boutique-recruiting-via-boutique-recruiting?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs) | Special Counsel Employment Attorney | Los Angeles | 7+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/boutique-recruiting-via-boutique-recruit-special-counsel-employment-attorney-2f007fc?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs) |
@@ -142,7 +142,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
