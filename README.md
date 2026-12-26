@@ -5,14 +5,14 @@ Legal roles in Los Angeles: law firm associates, paralegals, legal assistants an
 **How to open a role**
 
 1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old. 6 roles on this list are newer than that, so the employer is hidden until the date shown. Members see them now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-trial), card needed, then $17 a month.
+2. A role is free for everyone once it is three days old. 7 roles on this list are newer than that, so the employer is hidden until the date shown. Members see them now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-trial), card needed, then $17 a month.
 3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
 
-**142 open postings from 50 employers on our board** (134 different jobs; some are posted once per office) · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/law/los-angeles?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.search)
+**143 open postings from 50 employers on our board** (135 different jobs; some are posted once per office) · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/law/los-angeles?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.search)
 
 **Employers with the most open roles:** Lewis Brisbois (13), Jacoby and Meyers (10), Morgan and Morgan (9), Munger Tolles and Olson (7), Public Counsel (7), Fragomen (6). 70 postings state pay and 6 state a closing date.
 
-Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (6)](#new-in-the-last-3-days-6)
+Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (7)](#new-in-the-last-3-days-7)
 
 ## Closing soonest
 
@@ -159,12 +159,13 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Public Counsel](https://www.bellavego.com/firms/public-counsel/2027-summer?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.firm) | [2027 Summer Intern - Consumer Rights & Economic Justice Project](https://www.bellavego.com/jobs/public-counsel-2027-summer-intern-consumer-rights-economic-justice-project-244e8c6?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.role) | Los Angeles, CA | Summer 2027 |  | Aug 31 | [Apply](https://www.bellavego.com/jobs/public-counsel-2027-summer-intern-consumer-rights-economic-justice-project-244e8c6?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.apply) |
 | [Skadden](https://www.bellavego.com/firms/skadden?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.firm) | [Los Angeles - Real Estate Junior to Senior Associate or Counsel](https://www.bellavego.com/jobs/skadden-los-angeles-real-estate-junior-to-senior-associate-or-counsel-77e20db?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.role) | Los Angeles, CA | 3+ yrs | $260K | Jun 12 | [Apply](https://www.bellavego.com/jobs/skadden-los-angeles-real-estate-junior-to-senior-associate-or-counsel-77e20db?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.apply) |
 
-## New in the last 3 days (6)
+## New in the last 3 days (7)
 
 These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
 | Role | Location | Level | Link |
 |---|---|---|---|
+| Appeals Unit Law Clerk | Los Angeles, CA | Summer 2027 | [Opens Dec 28](https://www.bellavego.com/internships/2027-summer/law-student-programs?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=621d1c6&utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.locked-trial) |
 | Legal Executive Assistant - Disputes | Los Angeles, CA | 3+ yrs | [Opens Dec 28](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=5ce9a39&utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.locked-trial) |
 | Associate Attorney - Personal Injury | Los Angeles, CA | 2+ yrs (est.) | [Opens Dec 27](https://www.bellavego.com/law/experienced/plaintiff-side-contingency?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=40b05a8&utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.locked-trial) |
 | Workers' Compensation Associate Attorney | Los Angeles, CA | 2+ yrs (est.) | [Opens Dec 27](https://www.bellavego.com/law/experienced/plaintiff-side-contingency?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=9f92c6c&utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.locked-trial) |
