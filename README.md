@@ -8,7 +8,7 @@ Legal roles in Los Angeles: law firm associates, paralegals, legal assistants an
 2. A role is free for everyone once it is three days old.
 3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
 
-**150 open postings from 53 employers on our board** (142 different jobs; some are posted once per office) · updated December 28, 2026, once a day · [search and filter them](https://www.bellavego.com/law/los-angeles?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.search)
+**150 open postings from 53 employers on our board** (142 different jobs; some are posted once per office) · updated December 29, 2026, once a day · [search and filter them](https://www.bellavego.com/law/los-angeles?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.search)
 
 **Employers with the most open roles:** Lewis Brisbois (13), Jacoby and Meyers (10), Morgan and Morgan (9), Public Counsel (8), Munger Tolles and Olson (7), Fragomen (6). 77 postings state pay and 7 state a closing date.
 
@@ -186,7 +186,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.answers).
 
-Every posting in this list is free to open. As of December 28, 2026, [California Law Jobs](../../../california-law-jobs) has 11 new ones that are members-only for their first 3 days.
+Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
 ## Related lists
 
