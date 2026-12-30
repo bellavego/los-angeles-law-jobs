@@ -2,7 +2,7 @@
 
 Legal roles in Los Angeles: law firm associates, paralegals, legal assistants and in-house counsel.
 
-**143 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/law/los-angeles?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-search).
+**143 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/law/los-angeles?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-search).
 
 Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
