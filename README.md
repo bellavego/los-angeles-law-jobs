@@ -2,21 +2,27 @@
 
 Legal roles in Los Angeles: law firm associates, paralegals, legal assistants and in-house counsel.
 
-**145 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/los-angeles?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-search).
+**145 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/los-angeles?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the newest role here now ([title](#new-in-the-last-3-days-1)).
 
-Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
+**Closing in the next 60 days (5 jobs)**
+
+- **Jan 31** · [Appeals Unit Law Clerk](https://www.bellavego.com/jobs/federal-public-defender-central-district-appeals-unit-law-clerk-621d1c6?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-closing) · Federal Public Defender, Central District of California · Los Angeles, CA · unpaid
+- **Jan 31** · [2028 2L Summer Associate - Los Angeles](https://www.bellavego.com/jobs/o-melveny-and-myers-2028-2l-summer-associate-los-angeles-ee27e23?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-closing) · O'Melveny and Myers · Los Angeles, CA
+- **Feb 28** · [2027 1L + 2028 2L Summer Associate - Los Angeles](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-summer-associate-los-angeles-196a8b3?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-closing) · Morrison Foerster · Los Angeles, CA · [1 more at Morrison Foerster](https://www.bellavego.com/firms/morrison-foerster/1l-summer?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.closing-more)
+- **Mar 1** · [2028 Los Angeles Summer Associate](https://www.bellavego.com/jobs/quinn-emanuel-2028-los-angeles-summer-associate-2d09329?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-closing) · Quinn Emanuel · Los Angeles, CA
+- [More closing dates](#more-closing-dates)
+
+Jump to: [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Newest free jobs**
 
-- [Appeals Unit Law Clerk](https://www.bellavego.com/jobs/federal-public-defender-central-district-appeals-unit-law-clerk-621d1c6?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-free) · Federal Public Defender, Central District of California · Los Angeles, CA · posted Dec 25
-- [Legal Executive Assistant - Disputes](https://www.bellavego.com/jobs/dla-piper-legal-executive-assistant-disputes-5ce9a39?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-free) · DLA Piper · Los Angeles, CA · posted Dec 25
+- [Legal Executive Assistant - Disputes](https://www.bellavego.com/jobs/dla-piper-legal-executive-assistant-disputes-5ce9a39?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-free) · DLA Piper · Los Angeles, CA · $94K-$125K a year · posted Dec 25
 - [Associate Attorney - Personal Injury](https://www.bellavego.com/jobs/levin-and-nalbandyan-associate-attorney-personal-injury-40b05a8?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-free) · Levin and Nalbandyan · Los Angeles, CA · posted Dec 24
-- [Senior Counsel](https://www.bellavego.com/jobs/tyson-and-mendes-senior-counsel-47edf72?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-free) · Tyson and Mendes · Los Angeles, CA · posted Dec 24
-- [Business Immigration Consultant](https://www.bellavego.com/jobs/fragomen-business-immigration-consultant-b6e063f?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-free) · Fragomen · Los Angeles, CA · posted Dec 23
-
-**A free account opens 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/law/los-angeles?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-new) or [the titles below](#new-in-the-last-3-days-1). Sign in with Google, no card.
+- [Senior Counsel](https://www.bellavego.com/jobs/tyson-and-mendes-senior-counsel-47edf72?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-free) · Tyson and Mendes · Los Angeles, CA · $160K-$190K a year · posted Dec 24
+- [Business Immigration Consultant](https://www.bellavego.com/jobs/fragomen-business-immigration-consultant-b6e063f?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-free) · Fragomen · Los Angeles, CA · $75K-$89K a year · posted Dec 23
+- [Litigation Assistant (3-10+)](https://www.bellavego.com/jobs/ohagan-meyer-litigation-assistant-3-10-fe4b7bb?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-free) · OHagan Meyer · Los Angeles, CA · $75K-$100K a year · posted Dec 22
 
 **Closest lists:** [California Law Jobs](https://github.com/bellavego/california-law-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
 
@@ -24,16 +30,12 @@ Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (1)](#ne
 
 **Employers with the most open roles:** Lewis Brisbois (13), Jacoby and Meyers (11), Morgan and Morgan (9), Public Counsel (8), Munger Tolles and Olson (7), Fragomen (6). 94 postings state pay and 7 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/los-angeles-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/los-angeles-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
-## Closing soonest
+## More closing dates
 
 | Closes | Employer | Roles |
 |---|---|---|
-| Jan 31 | Federal Public Defender, Central District of California | [Appeals Unit Law Clerk](https://www.bellavego.com/jobs/federal-public-defender-central-district-appeals-unit-law-clerk-621d1c6?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.closing) |
-| Jan 31 | O'Melveny and Myers | [2028 2L Summer Associate - Los Angeles](https://www.bellavego.com/jobs/o-melveny-and-myers-2028-2l-summer-associate-los-angeles-ee27e23?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.closing) |
-| Feb 28 | Morrison Foerster | [2027 1L + 2028 2L Summer Associate - Los Angeles](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-summer-associate-los-angeles-196a8b3?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.closing)<br>[2027 1L + 2028 2L Keith Wetmore Fellowship for Excellence, Diversity, and…](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-keith-wetmore-fellowship-for-excellence-diversity-and-d9e1e87?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.closing) |
-| Mar 1 | Quinn Emanuel | [2028 Los Angeles Summer Associate](https://www.bellavego.com/jobs/quinn-emanuel-2028-los-angeles-summer-associate-2d09329?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.closing) |
 | Mar 31 | Milbank | [Los Angeles - 2028 2L Summer Associate](https://www.bellavego.com/jobs/milbank-los-angeles-2028-2l-summer-associate-167dbf4?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.closing) |
 | Mar 31 | Proskauer | [Proskauer Los Angeles 2028 Summer Associate](https://www.bellavego.com/jobs/proskauer-proskauer-los-angeles-2028-summer-associate-90ba78f?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.closing) |
 
@@ -228,4 +230,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/los-angeles-law-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/los-angeles-law-jobs/issues/new).
