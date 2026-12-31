@@ -4,6 +4,8 @@ Legal roles in Los Angeles: law firm associates, paralegals, legal assistants an
 
 **143 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/law/los-angeles?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Newest free jobs**
@@ -14,7 +16,7 @@ Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (1)](#ne
 - [Senior Counsel](https://www.bellavego.com/jobs/tyson-and-mendes-senior-counsel-47edf72?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-free) · Tyson and Mendes · Los Angeles, CA · posted Dec 24
 - [Business Immigration Consultant](https://www.bellavego.com/jobs/fragomen-business-immigration-consultant-b6e063f?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-free) · Fragomen · Los Angeles, CA · posted Dec 23
 
-**Members can open 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/law/los-angeles?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-new) or [the titles below](#new-in-the-last-3-days-1). 7-day trial, card needed, then $17 a month.
+**A free account opens 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/law/los-angeles?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.top-new) or [the titles below](#new-in-the-last-3-days-1). Sign in with Google, no card.
 
 **Closest lists:** [California Law Jobs](https://github.com/bellavego/california-law-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
 
@@ -187,11 +189,11 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## New in the last 3 days (1)
 
-These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.new-trial) with a Google account, no card.
 
 | Role | Location | Link |
 |---|---|---|
-| Paralegal - Real Estate | Los Angeles, CA | [Opens Jan 1](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=3ad4e13&utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.locked-trial) |
+| Paralegal - Real Estate | Los Angeles, CA | [Opens Jan 1](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3ad4e13&utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.locked-trial) |
 
 ## How to read this list
 
@@ -205,7 +207,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.trial) with a Google account, no card.
 
 ## Related lists
 
