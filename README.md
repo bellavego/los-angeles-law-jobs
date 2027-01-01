@@ -26,12 +26,6 @@ Jump to: [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Closest lists:** [California Law Jobs](https://github.com/bellavego/california-law-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
 
-**153 open postings from 55 employers on our board** (146 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Lewis Brisbois (13), Jacoby and Meyers (11), Morgan and Morgan (9), Public Counsel (8), Munger Tolles and Olson (7), Fragomen (6). 94 postings state pay and 7 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/los-angeles-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## More closing dates
 
 | Closes | Employer | Roles |
@@ -198,6 +192,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Role | Location | Link |
 |---|---|---|
 | Paralegal - Real Estate | Los Angeles, CA | [Opens Jan 1](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3ad4e13&utm_source=github&utm_medium=list&utm_campaign=los-angeles-law-jobs&utm_content=los-angeles-law-jobs.locked-trial) |
+
+## This list in numbers
+
+**153 open postings from 55 employers on our board** (146 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Lewis Brisbois (13), Jacoby and Meyers (11), Morgan and Morgan (9), Public Counsel (8), Munger Tolles and Olson (7), Fragomen (6). 94 postings state pay and 7 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/los-angeles-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
